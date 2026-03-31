@@ -1,0 +1,14 @@
+# Core (required)
+pdfplumber>=0.11.0
+PyMuPDF>=1.24.0
+Pillow>=10.0.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# OCR (optional — for scanned PDFs / images)
+paddleocr>=2.8.0
+numpy>=1.26,<2
+
+# AI-powered extraction (optional — for enhanced accuracy)
+docling>=2.0.0
+img2table[paddle]
